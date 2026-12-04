@@ -1,9 +1,9 @@
 // Mode hors ligne : garde une copie de l'app sur le téléphone.
 // Changer VERSION à chaque mise à jour pour que le téléphone la récupère.
-var VERSION = "prepa-air-20261204-102437";
+var VERSION = "prepa-air-20261204-103801";
 var FICHIERS = [
   "./", "index.html", "css/style.css", "manifest.webmanifest",
-  "js/config.js", "js/data_vocab.js", "js/data_anglais.js", "js/psycho.js", "js/bip.js", "js/app.js",
+  "js/config.js", "js/data_vocab.js", "js/data_anglais.js", "js/data_verbal.js", "js/psycho.js", "js/bip.js", "js/app.js",
   "icones/icone-180.png", "icones/icone-192.png", "icones/icone-512.png"
 ];
 self.addEventListener("install", function (e) {

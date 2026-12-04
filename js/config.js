@@ -22,5 +22,23 @@ var LUC_LEGER = { vitesseDepart: 8.5, hausseParPalier: 0.5, distance: 20, dureeP
 // Séance du jour
 var SEANCE = { psycho: 8, anglais: 7 };
 
-// Temps maximum par question (secondes)
-var TEMPS = { psycho: 40, anglais: 25 };
+// Les 6 tests psychotechniques (TAMI-C). « questions » et « minutes » = format
+// annoncé par les sites de préparation (non officiel) pour le test chronométré.
+// « seconde » = temps par question à l'entraînement.
+var TESTS_PSY = {
+  raisonnement: { nom: "Raisonnement", questions: 25, minutes: 14, seconde: 45,
+    info: "Des cubes dont on voit 3 faces : chaque face suit sa propre logique (points, flèche, forme). Trouve le cube suivant. Aussi des suites de nombres." },
+  spatial: { nom: "Spatial", questions: 25, minutes: 7, seconde: 20,
+    info: "Un damier tourne de 90°, 180° ou 270°. Retrouve-le parmi 5 propositions (attention aux damiers retournés comme dans un miroir)." },
+  maths: { nom: "Arithmétique", questions: 26, minutes: 18, seconde: 50,
+    info: "Calcul mental et petits problèmes sans calculatrice : pourcentages, fractions, règle de trois, durées, vitesses." },
+  verbal: { nom: "Verbal", questions: 31, minutes: 8, seconde: 20,
+    info: "Synonymes, contraires, mot intrus et définitions. Il faut aller vite : environ 15 secondes par question." },
+  attention: { nom: "Attention", questions: 40, minutes: 3.5, seconde: 10,
+    info: "4 suites de chiffres, de lettres ou de noms : trouve celle qui diffère, ou réponds « toutes identiques »." },
+  codage: { nom: "Vitesse de codage", questions: 45, minutes: 2.5, seconde: 8,
+    info: "Une grille de 12 mots avec leur code à 4 chiffres. Retrouve le plus vite possible le code du mot demandé (environ 3 secondes par question)." }
+};
+
+// Anglais (test de Chambéry : 150 questions en 55 min, soit 22 s par question)
+var ANGLAIS_TEST = { questions: 30, minutes: 11, seconde: 25 };
